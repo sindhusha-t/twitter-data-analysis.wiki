@@ -93,3 +93,16 @@ https://github.com/sindhusha-t/twitter-data-analysis/tree/master/Phase-1/logs
 [1] https://marcobonzanini.com/2015/03/02/mining-twitter-data-with-python-part-1/    
 [2] https://docs.inboundnow.com/guide/create-twitter-application/    
 [3] https://github.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/blob/master/ipynb/Chapter%201%20-%20Mining%20Twitter.ipynb
+
+### Screenshots
+1) Accessing twitter developer account and creating a new app.
+![](https://github.com/sindhusha-t/twitter-data-analysis/raw/master/Phase-1/Documentation/App%20creation.png)
+
+2) Collecting tweets and executing hadoop WordCount program on collected data.
+![](https://github.com/sindhusha-t/twitter-data-analysis/raw/master/Phase-1/Documentation/hadoop%20execution.png)
+
+3) Screenshot displaying hadoop WordCount program output.
+![](https://github.com/sindhusha-t/twitter-data-analysis/raw/master/Phase-1/Documentation/hadoop%20output.png)
+
+4) Screenshot displaying spark execution on collected tweets.
+![](https://github.com/sindhusha-t/twitter-data-analysis/raw/master/Phase-1/Documentation/Spark%20execution.png)
